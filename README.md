@@ -43,7 +43,7 @@ The REST API is at `https://www.onlyworlds.com/api/v2/`, with an interactive ref
 
 ## Changing the standard
 
-The schema changes through the [Council](https://council.onlyworlds.com): motions, votes and precedents. Schema requests and questions are welcome there, in [Discussions](https://github.com/OnlyWorlds/OnlyWorlds/discussions), or at [onlyworlds.com/feedback](https://www.onlyworlds.com/feedback). Bugs go to [Issues](https://github.com/OnlyWorlds/OnlyWorlds/issues).
+The schema changes through the [Council](https://council.onlyworlds.com): motions, votes and precedents. Schema requests and questions are welcome there or at [onlyworlds.com/feedback](https://www.onlyworlds.com/feedback). Bugs go to [Issues](https://github.com/OnlyWorlds/OnlyWorlds/issues).
 
 ## Links
 
