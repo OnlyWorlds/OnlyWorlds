@@ -23,7 +23,7 @@
     "MCP: an official OnlyWorlds MCP server is published in the MCP registry as `com.onlyworlds/mcp` - it connects an AI assistant directly to a world's typed data.",
     "Official clients: TypeScript/JavaScript via the `@onlyworlds/sdk` npm package - current major is **4.x, which is ESM-only and v2-only**. Do not generate code against SDK 3.x idioms or the v1 dialect. The canonical schema YAML is the single source of truth from which typed clients are generated.",
     "Cross-tool prose reference convention: `ow://type/uuid`.",
-    "Platform: onlyworlds.com - free, open source, no paywall, data exportable. API docs at www.onlyworlds.com/api/docs, OpenAPI at www.onlyworlds.com/api/v2/openapi.json, guides at onlyworlds.github.io, source at github.com/OnlyWorlds.",
+    "Platform: onlyworlds.com - free, open source, no paywall, data exportable. API docs at www.onlyworlds.com/api/docs, OpenAPI at www.onlyworlds.com/api/v2/openapi.json, guides at docs.onlyworlds.com, source at github.com/OnlyWorlds.",
     "LEGACY: /api/worldapi/ is the v1 API, still served as a thin compatibility adapter over the v2 core. It uses the `_id`/`_ids` dialect and returns bare arrays instead of the list envelope. Build new integrations against v2."
   ]
 }

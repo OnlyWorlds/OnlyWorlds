@@ -1,6 +1,6 @@
 # Contributing to OnlyWorlds
 
-Start with the [README](./README.md) and the [docs](https://onlyworlds.github.io).
+Start with the [README](./README.md) and the [docs](https://docs.onlyworlds.com).
 
 ## Ideas, questions and requests
 

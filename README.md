@@ -37,9 +37,9 @@ Get the schema from [schema-dist](https://github.com/OnlyWorlds/schema-dist): it
 | AI assistants | the MCP server, a connector address for an MCP client: `https://www.onlyworlds.com/mcp` (a bare GET, such as curl, answers 405) |
 | Claude Code | the [toolkit](https://github.com/OnlyWorlds/toolkit) plugin |
 
-Using Godot, Unreal or another engine without an SDK: see [Games](https://onlyworlds.github.io/docs/development/games) in the docs.
+Using Godot, Unreal or another engine without an SDK: see [Games](https://docs.onlyworlds.com/docs/development/games) in the docs.
 
-The REST API is at `https://www.onlyworlds.com/api/v2/`, with an interactive reference at [/api/docs](https://www.onlyworlds.com/api/docs). Keys are per world, sent as `API-Key` and `API-Pin` headers. The developer docs are at [onlyworlds.github.io](https://onlyworlds.github.io).
+The REST API is at `https://www.onlyworlds.com/api/v2/`, with an interactive reference at [/api/docs](https://www.onlyworlds.com/api/docs). Keys are per world, sent as `API-Key` and `API-Pin` headers. The developer docs are at [docs.onlyworlds.com](https://docs.onlyworlds.com).
 
 ## Changing the standard
 
@@ -47,7 +47,7 @@ The schema changes through the [Council](https://council.onlyworlds.com): motion
 
 ## Links
 
-[onlyworlds.com](https://www.onlyworlds.com) · [Docs](https://onlyworlds.github.io) · [API reference](https://www.onlyworlds.com/api/docs) · [Tools](https://www.onlyworlds.com/tools) · [Discord](https://discord.gg/twCjqvVBwb) · [Feedback](https://www.onlyworlds.com/feedback)
+[onlyworlds.com](https://www.onlyworlds.com) · [Docs](https://docs.onlyworlds.com) · [API reference](https://www.onlyworlds.com/api/docs) · [Tools](https://www.onlyworlds.com/tools) · [Discord](https://discord.gg/twCjqvVBwb) · [Feedback](https://www.onlyworlds.com/feedback)
 
 ## Licence and contributions
 
