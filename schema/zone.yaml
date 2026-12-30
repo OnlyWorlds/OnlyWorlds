@@ -52,6 +52,6 @@ properties:
         type: "multi-link"
         items:
           type: "string"
-        description: "Influential mechanics acted within, upon, or by the zone"
+        description: "Constructs at work within the zone, upon it, or through it"
         category: "Construct"
 

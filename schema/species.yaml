@@ -47,7 +47,7 @@ properties:
         description: "Overall behavioral disposition"
       communication:
         type: "string"
-        description: "Typical methods and approaches of interaction"
+        description: "How members of the species typically communicate"
       aggression:
         type: "integer"
         minimum: 0
@@ -57,7 +57,7 @@ properties:
         type: "multi-link"
         items:
           type: "string"
-        description: "Behavioral patterns associated with the species"
+        description: "Traits associated with the species"
         category: "Trait"
 
   World:

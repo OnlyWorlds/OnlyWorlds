@@ -56,7 +56,7 @@ properties:
     properties:
       status:
         type: string
-        description: "Current situation or classification of the creature"
+        description: "Current condition or situation of the creature"
       birth_date:
         type: integer
         description: "The time of the creature's birth, in the world's time unit (World time_basic_unit)"

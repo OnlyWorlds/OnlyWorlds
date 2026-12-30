@@ -34,7 +34,7 @@ properties:
         description: "Primary behaviors or actions the collective engages in"
       disposition:
         type: "string"
-        description: "Emotional control or volatility expressed by the collective"
+        description: "Usual temper and attitude of the collective, and how steady or volatile it is"
       state:
         type: "string"
         description: "Current condition or operational status of the collective"

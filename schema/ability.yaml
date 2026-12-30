@@ -48,10 +48,10 @@ properties:
     properties:
       prevalence:
         type: "string"
-        description: "How widely the ability is known or practiced, and potential clues to its origins and cultural diffusion"
+        description: "How widely the ability is known or practiced, among whom, and how it has spread"
       tradition:
         type: "single-link"
-        description: "A construct that expresses the conceptual, social, or institutional system this ability operates within"
+        description: "The school, custom, or teaching, as a construct, in which this ability is practiced"
         category: "Construct"
       source:
         type: "single-link"
@@ -71,5 +71,5 @@ properties:
         type: "multi-link"
         items:
           type: "string"
-        description: "Magic frameworks or structures that the ability associates with"
+        description: "Frameworks, magical or otherwise, that the ability is associated with"
         category: "Construct"

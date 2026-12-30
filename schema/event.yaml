@@ -16,10 +16,10 @@ properties:
         description: "Outcomes and impacts resulting from the event"
       start_date:
         type: "integer"
-        description: "Date on which the event began"
+        description: "Date on which the event began, in the world's time unit (World time_basic_unit)"
       end_date:
         type: "integer"
-        description: "Date on which the event concluded"
+        description: "Date on which the event concluded, in the world's time unit (World time_basic_unit)"
       triggers:
         type: "multi-link"
         items:
@@ -124,5 +124,5 @@ properties:
         type: "multi-link"
         items:
           type: "string"
-        description: "Concepts, systems or built entities relevant to the event"
+        description: "Concepts, systems or other constructs relevant to the event"
         category: "Construct"

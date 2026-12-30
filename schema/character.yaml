@@ -65,7 +65,7 @@ properties:
     properties:
       reputation:
         type: "string"
-        description: "Brief summary of the character's current condition, role, or predicament"
+        description: "How the character is seen: what others say and think of them, by whom and where"
       location:
         type: "single-link"
         description: "The character's present physical location"

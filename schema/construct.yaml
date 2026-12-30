@@ -22,7 +22,7 @@ properties:
         description: "The point in time when the construct began or was first established, in the world's time unit (World time_basic_unit)"
       end_date:
         type: "integer"
-        description: "The point in time when the construct ceased to function or lost its meaning"
+        description: "The point in time when the construct ceased to function or lost its meaning, in the world's time unit (World time_basic_unit)"
       founder:
         type: "single-link"
         description: "Character who conceived or initiated the construct"

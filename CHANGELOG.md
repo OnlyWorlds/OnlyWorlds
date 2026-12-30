@@ -4,6 +4,22 @@ What changed in the OnlyWorlds standard, newest first. The version is in [`VERSI
 
 Tools usually read the standard through [schema-dist](https://github.com/OnlyWorlds/schema-dist), whose releases say which version of the standard each one carries.
 
+## 00.34.02 (2026-12-30)
+
+Editorial: seventeen descriptions that explained another field than their own, or left out the unit; no field, type or link changed.
+
+- **Ability**: `prevalence` reads "How widely the ability is known or practiced, among whom, and how it has spread"; `tradition` reads "The school, custom, or teaching, as a construct, in which this ability is practiced"; `systems` reads "Frameworks, magical or otherwise, that the ability is associated with".
+- **Character**: `reputation` reads "How the character is seen: what others say and think of them, by whom and where".
+- **Collective**: `disposition` reads "Usual temper and attitude of the collective, and how steady or volatile it is".
+- **Construct**: `end_date` reads "The point in time when the construct ceased to function or lost its meaning, in the world's time unit (World time_basic_unit)".
+- **Creature**: `status` reads "Current condition or situation of the creature".
+- **Event**: `start_date` reads "Date on which the event began, in the world's time unit (World time_basic_unit)"; `end_date` reads "Date on which the event concluded, in the world's time unit (World time_basic_unit)"; `constructs` reads "Concepts, systems or other constructs relevant to the event".
+- **Location**: `founding_date` reads "Date on which the location was founded, established, or designated, in the world's time unit (World time_basic_unit)"; `governing_title` reads "Title of the office that governs the location, assigned by its primary power".
+- **Marker**: `zone` reads "Zone that this marker helps to define".
+- **Relation**: `intensity` reads "Strength of the relation, on a relative scale of 0 to 100".
+- **Species**: `communication` reads "How members of the species typically communicate"; `traits` reads "Traits associated with the species".
+- **Zone**: `principles` reads "Constructs at work within the zone, upon it, or through it".
+
 ## 00.34.01 (2026-11-13)
 
 Editorial: one description sharpened, no field changed; and three description fixes of 2026-11-03, listed here late.

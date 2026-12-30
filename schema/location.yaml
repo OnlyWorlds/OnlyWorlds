@@ -13,7 +13,7 @@ properties:
         description: "Main use, role, or purpose of the location within the world"
       founding_date:
         type: "integer"
-        description: "Date on which the location was founded, established, or designated"
+        description: "Date on which the location was founded, established, or designated, in the world's time unit (World time_basic_unit)"
       parent_location:
         type: "single-link"
         category: "Location"
@@ -42,7 +42,7 @@ properties:
       governing_title:
           type: "single-link"
           category: "Title"
-          description: "Governing figure assigned by the location's primary power"
+          description: "Title of the office that governs the location, assigned by its primary power"
       secondary_powers:
           type: "multi-link"
           items:

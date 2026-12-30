@@ -13,7 +13,7 @@ properties:
         category: "Map" 
       zone:  
         type: "single-link"
-        description: "Zone that is defined by this marker" 
+        description: "Zone that this marker helps to define" 
         category: "Zone" 
       x:
         type: "integer" 
